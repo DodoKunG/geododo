@@ -1,11 +1,13 @@
 import type { LocationSet } from "./types";
 
 /**
- * Sample location set. panoramaUrl paths point at /public/panoramas — drop in your
- * own equirectangular (2:1) jpg/png files there, sourced e.g. from:
- *  - Wikimedia Commons "Category:Equirectangular panoramas"
- *  - Mapillary 360 images (via their API, downloaded ahead of time)
- *  - Your own 360 camera shots
+ * Sample location set. These 3 use real equirectangular (2:1) panoramas hosted on
+ * Wikimedia Commons — good enough to try the full game loop. Add more by dropping
+ * files in /public/panoramas (see public/panoramas/README.txt) or linking more
+ * Commons images. Sourcing: Wikimedia Commons "Category:360° panoramas with
+ * equirectangular projection" — check that category on a file page before using
+ * it; plenty of "panorama" uploads are wide-angle photos, not full spheres, and
+ * will look stretched in PanoramaViewer.
  * See README.md "Building a location set" for details.
  */
 export const DEFAULT_LOCATION_SET: LocationSet = {
@@ -14,57 +16,33 @@ export const DEFAULT_LOCATION_SET: LocationSet = {
   locations: [
     {
       id: "loc-1",
-      lat: 48.8584,
-      lng: 2.2945,
-      panoramaUrl: "/panoramas/paris-eiffel-tower.jpg",
+      lat: 48.8535,
+      lng: 2.2892,
+      panoramaUrl:
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Pont_de_Bir-Hakeim_and_the_Eiffel_Tower%2C_April_2007.jpg/2000px-Pont_de_Bir-Hakeim_and_the_Eiffel_Tower%2C_April_2007.jpg",
       heading: 0,
       country: "France",
-      label: "Paris",
+      label: "Paris — Pont de Bir-Hakeim",
     },
     {
       id: "loc-2",
-      lat: 40.6892,
-      lng: -74.0445,
-      panoramaUrl: "/panoramas/new-york-liberty.jpg",
+      lat: 40.7527,
+      lng: -73.9772,
+      panoramaUrl:
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Grand_Central_Terminal%2C_New_York%2C_USA_%2832731642928%29.jpg/2000px-Grand_Central_Terminal%2C_New_York%2C_USA_%2832731642928%29.jpg",
       heading: 0,
       country: "United States",
-      label: "New York",
+      label: "New York — Grand Central Terminal",
     },
     {
       id: "loc-3",
-      lat: 35.6586,
-      lng: 139.7454,
-      panoramaUrl: "/panoramas/tokyo-tower.jpg",
+      lat: 35.72468,
+      lng: 139.68639,
+      panoramaUrl:
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Memorial_for_Tokiwa-so_apartment_house.jpg/2000px-Memorial_for_Tokiwa-so_apartment_house.jpg",
       heading: 0,
       country: "Japan",
-      label: "Tokyo",
-    },
-    {
-      id: "loc-4",
-      lat: -33.8568,
-      lng: 151.2153,
-      panoramaUrl: "/panoramas/sydney-opera-house.jpg",
-      heading: 0,
-      country: "Australia",
-      label: "Sydney",
-    },
-    {
-      id: "loc-5",
-      lat: 13.4125,
-      lng: 103.8667,
-      panoramaUrl: "/panoramas/angkor-wat.jpg",
-      heading: 0,
-      country: "Cambodia",
-      label: "Angkor Wat",
-    },
-    {
-      id: "loc-6",
-      lat: 41.8902,
-      lng: 12.4922,
-      panoramaUrl: "/panoramas/rome-colosseum.jpg",
-      heading: 0,
-      country: "Italy",
-      label: "Rome",
+      label: "Tokyo — Tokiwa-sō memorial",
     },
   ],
 };
